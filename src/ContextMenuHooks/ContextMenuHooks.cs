@@ -14,7 +14,7 @@ namespace ContextMenuHooks
 
 		internal const string Description = "A resonite mod that creates a \"ContextMenuHooks\" dynamic variable space for reading ContextMenu component data.";
 
-		internal const string VersionConstant = "2.0.0";
+		internal const string VersionConstant = "2.0.1";
 
 		private const string DynamicVariableSpaceName = "ContextMenuHooks";
 
